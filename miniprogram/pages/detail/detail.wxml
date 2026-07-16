@@ -1,0 +1,81 @@
+<view class="detail-page" wx:if="{{detail}}">
+  <view class="info-card">
+    <view class="info-header">
+      <view class="pet-bubble">{{detail.pet_type === 'dog' ? '🐶' : '🐱'}}</view>
+      <view class="info-titles">
+        <text class="owner">{{detail.owner_name}}</text>
+        <text class="pet-desc">{{petDesc}}</text>
+      </view>
+    </view>
+
+    <view class="meta-grid">
+      <view class="meta-item">
+        <text class="meta-label">电话</text>
+        <text class="meta-value">{{detail.phone}}</text>
+      </view>
+      <view class="meta-item">
+        <text class="meta-label">微信</text>
+        <text class="meta-value">{{detail.wechat_id || '-'}}</text>
+      </view>
+    </view>
+
+    <view class="count-bar">
+      <view class="count-item">
+        <text class="count-num">{{detail.total_count}}</text>
+        <text class="count-label">购买</text>
+      </view>
+      <view class="count-item">
+        <text class="count-num accent">{{detail.used_count}}</text>
+        <text class="count-label">已用</text>
+      </view>
+      <view class="count-item">
+        <text class="count-num success">{{detail.remaining_count}}</text>
+        <text class="count-label">剩余</text>
+      </view>
+    </view>
+
+    <view class="remark" wx:if="{{detail.remark}}">备注：{{detail.remark}}</view>
+  </view>
+
+  <view class="section-title">洗浴进度</view>
+  <view class="badge-panel">
+    <view class="badge-grid">
+      <view class="badge-cell" wx:for="{{detail.badges}}" wx:key="sequence_no">
+        <bath-badge
+          sequence-no="{{item.sequence_no}}"
+          status="{{item.status}}"
+          display-date="{{item.display_date || ''}}"
+        />
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{detail.remaining_count <= 0}}" class="exhausted-tip">洗浴次数已用完</view>
+
+  <view class="safe-bottom"></view>
+  <view class="footer">
+    <view class="btn-primary half {{detail.remaining_count <= 0 || consuming ? 'disabled' : ''}}" bindtap="onBath">洗 浴</view>
+    <view class="btn-secondary half" bindtap="goHistory">以往记录</view>
+  </view>
+
+  <view class="mask" wx:if="{{showConfirm}}" bindtap="closeConfirm">
+    <view class="dialog" catchtap="noop">
+      <view class="dialog-badge">🛁</view>
+      <view class="dialog-title">确认洗浴登记</view>
+      <view class="dialog-body">
+        <view class="dialog-row"><text class="k">主人</text><text class="v">{{detail.owner_name}}</text></view>
+        <view class="dialog-row"><text class="k">宠物</text><text class="v">{{detail.pet_name}}</text></view>
+        <view class="dialog-row"><text class="k">本次</text><text class="v">第 {{nextSeq}} 次</text></view>
+        <view class="dialog-row"><text class="k">时间</text><text class="v">{{confirmTime}}</text></view>
+      </view>
+      <view class="dialog-actions">
+        <view class="btn-secondary half" bindtap="closeConfirm">取消</view>
+        <view class="btn-primary half" bindtap="confirmBath">确认</view>
+      </view>
+    </view>
+  </view>
+</view>
+<view wx:else class="empty-state">
+  <view class="empty-state-icon">⏳</view>
+  <view class="empty-state-text">加载中...</view>
+</view>

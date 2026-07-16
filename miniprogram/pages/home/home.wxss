@@ -1,0 +1,128 @@
+.home-page {
+  min-height: 100vh;
+  background: #FFF7F2;
+  box-sizing: border-box;
+}
+
+.hero {
+  padding: 48rpx 36rpx 80rpx;
+  background: linear-gradient(145deg, #FF8F5A 0%, #FF7A45 55%, #E85F2A 100%);
+  border-radius: 0 0 48rpx 48rpx;
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hello {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.hero-desc {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.avatar {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  font-size: 32rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4rpx solid rgba(255, 255, 255, 0.4);
+}
+
+.panel {
+  margin: -48rpx 28rpx 0;
+  padding-bottom: 48rpx;
+}
+
+.panel-title {
+  font-size: 26rpx;
+  color: #8B8680;
+  margin-bottom: 16rpx;
+  padding-left: 8rpx;
+}
+
+.action-card {
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 28rpx;
+  padding: 32rpx 28rpx;
+  box-shadow: 0 8rpx 32rpx rgba(255, 122, 69, 0.1);
+}
+
+.action-icon-wrap {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(145deg, #FFF0E8, #FFE0CC);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24rpx;
+}
+
+.action-icon {
+  font-size: 44rpx;
+}
+
+.action-body {
+  flex: 1;
+}
+
+.action-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #2C2A28;
+}
+
+.action-desc {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8B8680;
+}
+
+.action-arrow {
+  font-size: 44rpx;
+  color: #D0C8C0;
+  font-weight: 300;
+}
+
+.tips-card {
+  margin-top: 24rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  box-shadow: 0 4rpx 20rpx rgba(44, 42, 40, 0.04);
+}
+
+.tips-label {
+  display: block;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #FF7A45;
+  margin-bottom: 10rpx;
+}
+
+.tips-text {
+  display: block;
+  font-size: 24rpx;
+  color: #8B8680;
+  line-height: 1.6;
+}

@@ -1,0 +1,84 @@
+<view class="register-page">
+  <view class="section-title">用户信息</view>
+  <view class="form-card">
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>主人姓名</view>
+      <input class="form-input {{errors.owner_name ? 'error' : ''}}" value="{{form.owner_name}}" maxlength="20" placeholder="请填写主人姓名" data-field="owner_name" bindinput="onInput" />
+      <view wx:if="{{errors.owner_name}}" class="form-error">{{errors.owner_name}}</view>
+    </view>
+    <view class="form-item">
+      <view class="form-label">微信号</view>
+      <input class="form-input" value="{{form.wechat_id}}" maxlength="50" placeholder="选填" data-field="wechat_id" bindinput="onInput" />
+    </view>
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>电话号码</view>
+      <input class="form-input {{errors.phone ? 'error' : ''}}" value="{{form.phone}}" type="number" maxlength="11" placeholder="请输入11位手机号" data-field="phone" bindinput="onInput" />
+      <view wx:if="{{errors.phone}}" class="form-error">{{errors.phone}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">宠物信息</view>
+  <view class="form-card">
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>宠物名</view>
+      <input class="form-input {{errors.pet_name ? 'error' : ''}}" value="{{form.pet_name}}" maxlength="20" placeholder="请填写宠物名" data-field="pet_name" bindinput="onInput" />
+      <view wx:if="{{errors.pet_name}}" class="form-error">{{errors.pet_name}}</view>
+    </view>
+
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>猫/狗</view>
+      <radio-group class="radio-group" bindchange="onPetTypeChange">
+        <label class="radio-item"><radio value="cat" checked="{{form.pet_type === 'cat'}}" color="#FF9500" />猫</label>
+        <label class="radio-item"><radio value="dog" checked="{{form.pet_type === 'dog'}}" color="#FF9500" />狗</label>
+      </radio-group>
+    </view>
+
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>品种</view>
+      <picker mode="selector" range="{{breedNames}}" value="{{breedIndex}}" bindchange="onBreedChange">
+        <view class="form-input {{errors.breed ? 'error' : ''}}">{{form.breed || '请选择品种'}}</view>
+      </picker>
+      <view wx:if="{{errors.breed}}" class="form-error">{{errors.breed}}</view>
+    </view>
+
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>长毛/短毛</view>
+      <radio-group class="radio-group" bindchange="onHairTypeChange">
+        <label class="radio-item"><radio value="long" checked="{{form.hair_type === 'long'}}" color="#FF9500" />长毛</label>
+        <label class="radio-item"><radio value="short" checked="{{form.hair_type === 'short'}}" color="#FF9500" />短毛</label>
+      </radio-group>
+    </view>
+
+    <view class="form-item" wx:if="{{form.pet_type === 'dog'}}">
+      <view class="form-label"><text class="required">*</text>是否是大型犬</view>
+      <radio-group class="radio-group" bindchange="onDogSizeChange">
+        <label class="radio-item"><radio value="large" checked="{{form.dog_size === 'large'}}" color="#FF9500" />是</label>
+        <label class="radio-item"><radio value="small" checked="{{form.dog_size === 'small'}}" color="#FF9500" />否</label>
+      </radio-group>
+      <view wx:if="{{errors.dog_size}}" class="form-error">{{errors.dog_size}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">购买信息</view>
+  <view class="form-card">
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>购买次数</view>
+      <view class="count-row">
+        <input class="form-input count-input {{errors.total_count ? 'error' : ''}}" value="{{form.total_count}}" type="number" placeholder="如 12" data-field="total_count" bindinput="onInput" />
+        <text class="count-unit">次</text>
+      </view>
+      <view wx:if="{{errors.total_count}}" class="form-error">{{errors.total_count}}</view>
+    </view>
+    <view class="form-item">
+      <view class="form-label">备注</view>
+      <textarea class="form-input textarea" value="{{form.remark}}" maxlength="200" placeholder="选填，最多200字" data-field="remark" bindinput="onInput" />
+    </view>
+  </view>
+
+  <view class="safe-bottom"></view>
+  <view class="footer">
+    <view class="btn-primary {{submitting ? 'disabled' : ''}}" bindtap="onSubmit">
+      {{submitting ? '提交中...' : '登 记'}}
+    </view>
+  </view>
+</view>

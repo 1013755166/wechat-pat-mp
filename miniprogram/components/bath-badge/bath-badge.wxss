@@ -1,0 +1,54 @@
+.badge {
+  width: 100%;
+  height: 0;
+  padding-bottom: 110%;
+  position: relative;
+  background: #EDE8E4;
+  border-radius: 24rpx;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.badge.used {
+  background: linear-gradient(145deg, #FF9A65 0%, #FF7A45 55%, #E85F2A 100%);
+  box-shadow: 0 8rpx 20rpx rgba(255, 122, 69, 0.28);
+}
+
+.badge > text,
+.badge > view {
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.seq {
+  top: 16%;
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #9A938C;
+}
+
+.badge.used .seq {
+  color: #FFFFFF;
+}
+
+.date-wrap {
+  top: 46%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.date-line {
+  font-size: 18rpx;
+  color: #FFFFFF;
+  line-height: 1.35;
+  opacity: 0.95;
+}
+
+.unused-tip {
+  top: 52%;
+  font-size: 20rpx;
+  color: #A8A19A;
+}

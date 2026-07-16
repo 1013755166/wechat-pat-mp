@@ -1,0 +1,82 @@
+.mine-page {
+  padding: 40rpx 32rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.profile-card {
+  background: linear-gradient(145deg, #FF8F5A, #E85F2A);
+  border-radius: 32rpx;
+  padding: 56rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 28rpx;
+  box-shadow: 0 16rpx 40rpx rgba(255, 122, 69, 0.28);
+}
+
+.avatar-lg {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  font-size: 44rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+  border: 4rpx solid rgba(255, 255, 255, 0.45);
+}
+
+.name {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.role {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.menu-card {
+  background: #FFFFFF;
+  border-radius: 28rpx;
+  padding: 8rpx 32rpx;
+  margin-bottom: 48rpx;
+  box-shadow: 0 8rpx 28rpx rgba(255, 122, 69, 0.06);
+}
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32rpx 0;
+}
+
+.menu-label {
+  font-size: 28rpx;
+  color: #8B8680;
+}
+
+.menu-value {
+  font-size: 28rpx;
+  color: #2C2A28;
+  font-weight: 500;
+}
+
+.menu-value.accent {
+  color: #FF7A45;
+}
+
+.divider {
+  height: 1rpx;
+  background: #F0E8E2;
+}
+
+.logout {
+  margin: 0 8rpx;
+}

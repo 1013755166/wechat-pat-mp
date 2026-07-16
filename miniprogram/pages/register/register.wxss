@@ -1,0 +1,53 @@
+.register-page {
+  padding: 24rpx 28rpx 180rpx;
+  box-sizing: border-box;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  margin-right: 40rpx;
+  margin-bottom: 8rpx;
+  font-size: 28rpx;
+  padding: 12rpx 20rpx;
+  background: #FFFAF7;
+  border-radius: 999rpx;
+  border: 2rpx solid #F0E8E2;
+}
+
+.count-row {
+  display: flex;
+  align-items: center;
+}
+
+.count-input {
+  flex: 1;
+}
+
+.count-unit {
+  margin-left: 16rpx;
+  font-size: 28rpx;
+  color: #8B8680;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 140rpx;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20rpx 32rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  background: rgba(255, 247, 242, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 -4rpx 24rpx rgba(255, 122, 69, 0.06);
+}

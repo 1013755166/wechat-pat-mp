@@ -1,0 +1,33 @@
+<view class="history-page">
+  <view class="tip-banner">
+    <text class="tip-label">剩余可补录</text>
+    <view>
+      <text class="tip-num">{{maxAddCount}}</text>
+      <text class="tip-unit">次</text>
+    </view>
+  </view>
+
+  <view class="card" wx:for="{{cards}}" wx:key="key" wx:for-index="index">
+    <view class="card-header">
+      <text class="card-title">第 {{item.sequence_no}} 次</text>
+      <text wx:if="{{cards.length === 1 || index === 0}}" class="card-tag">不可删</text>
+      <text wx:else class="card-delete" data-index="{{index}}" bindtap="removeCard">×</text>
+    </view>
+    <view class="form-item">
+      <view class="form-label"><text class="required">*</text>洗浴时间</view>
+      <picker mode="date" value="{{item.bath_time}}" end="{{today}}" data-index="{{index}}" bindchange="onDateChange">
+        <view class="form-input {{item.error ? 'error' : ''}}">{{item.bath_time || '请选择日期'}}</view>
+      </picker>
+      <view wx:if="{{item.error}}" class="form-error">{{item.error}}</view>
+    </view>
+  </view>
+
+  <view class="add-btn {{cards.length >= maxAddCount ? 'disabled' : ''}}" bindtap="addCard">+</view>
+
+  <view class="safe-bottom"></view>
+  <view class="footer">
+    <view class="btn-primary {{submitting ? 'disabled' : ''}}" bindtap="onSubmit">
+      {{submitting ? '提交中...' : '提 交'}}
+    </view>
+  </view>
+</view>

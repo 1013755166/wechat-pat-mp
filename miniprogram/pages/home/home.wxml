@@ -1,0 +1,30 @@
+<view class="home-page">
+  <view class="hero">
+    <view class="hero-top">
+      <view>
+        <text class="hello">你好，{{staffName}}</text>
+        <text class="hero-desc">今天也要照顾好毛孩子们</text>
+      </view>
+      <view class="avatar">{{staffInitial}}</view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="panel-title">快捷入口</view>
+    <view class="action-card" bindtap="goRegister">
+      <view class="action-icon-wrap">
+        <text class="action-icon">🛁</text>
+      </view>
+      <view class="action-body">
+        <text class="action-title">洗浴登记</text>
+        <text class="action-desc">新建客户 · 核销次数 · 补录记录</text>
+      </view>
+      <text class="action-arrow">›</text>
+    </view>
+
+    <view class="tips-card">
+      <text class="tips-label">操作提示</text>
+      <text class="tips-text">先登记购卡信息，再进入详情页点「洗浴」核销，或「以往记录登记」批量补录。</text>
+    </view>
+  </view>
+</view>

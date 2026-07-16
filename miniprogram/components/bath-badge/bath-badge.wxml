@@ -1,0 +1,8 @@
+<view class="badge {{status === 'used' ? 'used' : ''}}">
+  <text class="seq">{{sequenceNo}}</text>
+  <view wx:if="{{status === 'used'}}" class="date-wrap">
+    <text class="date-line">{{yearText}}</text>
+    <text class="date-line">{{dayText}}</text>
+  </view>
+  <text wx:else class="unused-tip">未使用</text>
+</view>

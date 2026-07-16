@@ -1,0 +1,10 @@
+# jsconfig for @ path alias (optional for IDE)
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}

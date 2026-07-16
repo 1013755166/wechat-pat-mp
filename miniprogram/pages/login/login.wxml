@@ -1,0 +1,28 @@
+<!--pages/login/login.wxml-->
+<view class="login-page">
+  <view class="glow glow-1"></view>
+  <view class="glow glow-2"></view>
+
+  <view class="brand">
+    <view class="logo-wrap">
+      <text class="logo-emoji">🐕</text>
+    </view>
+    <text class="brand-title">狗狗洗浴卡</text>
+    <text class="brand-sub">客服登记后台</text>
+  </view>
+
+  <view class="form-card login-card">
+    <view class="form-item">
+      <view class="form-label">账号</view>
+      <input class="form-input" value="{{username}}" placeholder="请输入客服账号" maxlength="50" bindinput="onUsername" />
+    </view>
+    <view class="form-item">
+      <view class="form-label">密码</view>
+      <input class="form-input" value="{{password}}" password placeholder="请输入密码" maxlength="50" bindinput="onPassword" />
+    </view>
+    <view class="btn-primary {{loading ? 'disabled' : ''}}" bindtap="onLogin">
+      {{loading ? '登录中...' : '登 录'}}
+    </view>
+    <view class="hint">测试账号 service001 / 123456</view>
+  </view>
+</view>

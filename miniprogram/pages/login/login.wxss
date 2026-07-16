@@ -1,0 +1,83 @@
+.login-page {
+  min-height: 100vh;
+  padding: 140rpx 40rpx 64rpx;
+  background: linear-gradient(165deg, #FFE8D6 0%, #FFF7F2 42%, #FFF7F2 100%);
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2rpx);
+  pointer-events: none;
+}
+
+.glow-1 {
+  width: 280rpx;
+  height: 280rpx;
+  background: rgba(255, 179, 71, 0.35);
+  top: -40rpx;
+  right: -60rpx;
+}
+
+.glow-2 {
+  width: 220rpx;
+  height: 220rpx;
+  background: rgba(255, 122, 69, 0.2);
+  top: 220rpx;
+  left: -80rpx;
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 64rpx;
+  position: relative;
+  z-index: 1;
+}
+
+.logo-wrap {
+  width: 128rpx;
+  height: 128rpx;
+  margin: 0 auto 28rpx;
+  background: linear-gradient(145deg, #FFFFFF, #FFE8D6);
+  border-radius: 36rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16rpx 40rpx rgba(255, 122, 69, 0.2);
+}
+
+.logo-emoji {
+  font-size: 64rpx;
+  line-height: 1;
+}
+
+.brand-title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #2C2A28;
+  letter-spacing: 2rpx;
+}
+
+.brand-sub {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #8B8680;
+}
+
+.login-card {
+  position: relative;
+  z-index: 1;
+  padding: 40rpx 36rpx;
+}
+
+.hint {
+  margin-top: 28rpx;
+  text-align: center;
+  font-size: 22rpx;
+  color: #B0A9A1;
+}

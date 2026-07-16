@@ -1,0 +1,15 @@
+# FastAPI framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+# ORM
+SQLAlchemy==2.0.30
+# Validation
+pydantic==2.7.4
+# JWT
+python-jose[cryptography]==3.3.0
+# Password hash
+passlib[bcrypt]==1.7.4
+# Multipart form
+python-multipart==0.0.9
+# bcrypt version pin (passlib compatibility)
+bcrypt==4.0.1

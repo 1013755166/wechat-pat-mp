@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "洗浴详情",
+  "usingComponents": {
+    "bath-badge": "/components/bath-badge/bath-badge"
+  }
+}

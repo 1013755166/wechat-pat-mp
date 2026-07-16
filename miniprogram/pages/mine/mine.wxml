@@ -1,0 +1,21 @@
+<view class="mine-page">
+  <view class="profile-card">
+    <view class="avatar-lg">{{staffInitial}}</view>
+    <text class="name">{{staffName}}</text>
+    <text class="role">客服账号</text>
+  </view>
+
+  <view class="menu-card">
+    <view class="menu-row">
+      <text class="menu-label">工作台</text>
+      <text class="menu-value">洗浴卡登记</text>
+    </view>
+    <view class="divider"></view>
+    <view class="menu-row">
+      <text class="menu-label">主题</text>
+      <text class="menu-value accent">暖橙 Pet Soft</text>
+    </view>
+  </view>
+
+  <view class="btn-secondary logout" bindtap="onLogout">退出登录</view>
+</view>
